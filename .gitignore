@@ -1,0 +1,7 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Claude Code (local)
+.claude/
