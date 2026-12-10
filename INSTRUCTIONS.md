@@ -1,4 +1,4 @@
-# Hercules Game
+# Hercules-game
 
 A simple 2D platformer built with pygame (prototype/WIP).
 
